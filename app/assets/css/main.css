@@ -91,6 +91,7 @@ img {
   font-family: 'Baloo 2', Nunito, sans-serif;
   font-size: clamp(1.1rem, 2vw, 1.4rem);
   font-weight: 800;
+  white-space: nowrap;
   text-shadow: 0 3px 0 rgb(0 0 0 / 28%);
 }
 
@@ -119,9 +120,9 @@ img {
 }
 
 .hero-content {
-  width: min(760px, 100%);
+  width: min(980px, 100%);
   margin: clamp(70px, 12vh, 130px) auto 0;
-  transform: translateX(calc((min(1180px, 100vw) - min(760px, 100vw)) / -2));
+  transform: translateX(calc((min(1180px, 100vw) - min(980px, 100vw)) / -2));
 }
 
 .eyebrow,
@@ -166,8 +167,9 @@ h3 {
 h1 {
   margin: 18px 0 10px;
   color: var(--white);
-  font-size: clamp(4.3rem, 14vw, 9.8rem);
+  font-size: clamp(2.8rem, 8.2vw, 7.7rem);
   font-weight: 800;
+  white-space: nowrap;
   text-shadow:
     0 6px 0 #1c1715,
     0 14px 26px rgb(0 0 0 / 42%);
