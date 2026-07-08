@@ -54,7 +54,7 @@ img {
   color: var(--white);
   background:
     linear-gradient(90deg, rgb(30 18 10 / 86%) 0%, rgb(30 18 10 / 56%) 47%, rgb(30 18 10 / 12%) 100%),
-    url('/images/hero/chan-se-hero.jpg') center / cover;
+    url('/images/hero/chan-se-hero-2.png') center / cover;
   isolation: isolate;
 }
 
@@ -521,7 +521,7 @@ h1 {
     min-height: 86svh;
     background:
       linear-gradient(180deg, rgb(30 18 10 / 84%) 0%, rgb(30 18 10 / 56%) 64%, rgb(30 18 10 / 24%) 100%),
-      url('/images/hero/chan-se-hero.jpg') center / cover;
+      url('/images/hero/chan-se-hero-2.png') center / cover;
   }
 
   .topbar,

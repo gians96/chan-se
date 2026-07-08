@@ -1,6 +1,6 @@
-# CHAN-SE
+# CHAN-SE 2.0
 
-Landing educativa sobre Chankillo y Sechin construida con Nuxt 4, lista para desplegarse en Vercel.
+Landing educativa CHAN-SE 2.0 sobre Chankillo y Sechin construida con Nuxt 4, lista para desplegarse en Vercel.
 
 ## Comandos
 

@@ -4,7 +4,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   app: {
     head: {
-      title: 'CHAN-SE | Chankillo y Sechin',
+      title: 'CHAN-SE 2.0 | Chankillo y Sechin',
       htmlAttrs: { lang: 'es' },
       meta: [
         { charset: 'utf-8' },
@@ -12,7 +12,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Landing educativa para valorar Chankillo y Sechin mediante juegos ludicos para estudiantes de primaria.',
+            'Landing educativa CHAN-SE 2.0 para valorar Chankillo y Sechin mediante juegos ludicos para estudiantes de primaria.',
         },
         { name: 'theme-color', content: '#f6b73c' },
       ],

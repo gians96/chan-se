@@ -2,9 +2,9 @@
   <div class="site-shell">
     <header class="hero" aria-labelledby="hero-title">
       <nav class="topbar" aria-label="Instituciones">
-        <a class="brand" href="#inicio" aria-label="Inicio CHAN-SE">
+        <a class="brand" href="#inicio" aria-label="Inicio CHAN-SE 2.0">
           <img src="/images/brand/logo-colegio.jpg" alt="Logo del colegio" />
-          <span>CHAN-SE</span>
+          <span>CHAN-SE 2.0</span>
         </a>
 
         <div class="institution-logos">
@@ -18,7 +18,7 @@
           <Sun class="icon" aria-hidden="true" />
           Patrimonio, juego e identidad
         </p>
-        <h1 id="hero-title">CHAN-SE</h1>
+        <h1 id="hero-title">CHAN-SE 2.0</h1>
         <p class="hero-copy">
           Chankillo y Sechin se vuelven una aventura para aprender, jugar y
           valorar la historia que vive cerca de nosotros.
@@ -46,7 +46,7 @@
           </div>
           <p>
             Muchos estudiantes conocen poco sobre Sechin y Chankillo porque la
-            historia suele explicarse de manera tradicional. CHAN-SE transforma
+            historia suele explicarse de manera tradicional. CHAN-SE 2.0 transforma
             ese aprendizaje en actividades ludicas, visuales y participativas.
           </p>
         </div>
@@ -77,7 +77,7 @@
         <div class="section-inner">
           <div class="section-heading games-heading">
             <div>
-              <p class="section-kicker">Juegos CHAN-SE</p>
+              <p class="section-kicker">Juegos CHAN-SE 2.0</p>
               <h2 id="games-title">Tres retos para mirar la historia con otros ojos.</h2>
             </div>
             <p>
@@ -112,8 +112,8 @@
           </div>
           <img
             class="heritage-image"
-            src="/images/hero/chan-se-hero.jpg"
-            alt="Composicion de Chankillo, Sechin y el logotipo CHAN-SE"
+            src="/images/hero/chan-se-hero-2.png"
+            alt="Composicion de Chankillo, Sechin y el logotipo CHAN-SE 2.0"
           />
         </div>
       </section>
@@ -160,7 +160,7 @@
       <div class="section-inner closing-inner">
         <img src="/images/brand/logo-colegio.jpg" alt="Logo del colegio" />
         <p>
-          CHAN-SE invita a aprender con alegria, respetar nuestro legado y
+          CHAN-SE 2.0 invita a aprender con alegria, respetar nuestro legado y
           compartir la historia de Casma con orgullo.
         </p>
       </div>
@@ -203,31 +203,31 @@ const objectives = [
 
 const games = [
   {
-    title: 'CHAN-SE Blocks',
+    title: 'CHAN-SE 2.0 Blocks',
     tag: 'Construccion',
     image: '/images/games/game-blocks.jpg',
-    alt: 'Portada del juego CHAN-SE Blocks',
+    alt: 'Portada del juego CHAN-SE 2.0 Blocks',
     text: 'Un reto para ordenar ideas, piezas y simbolos como si cada bloque guardara una parte de la historia.',
   },
   {
-    title: 'CHAN-SE Memory',
+    title: 'CHAN-SE 2.0 Memory',
     tag: 'Memoria visual',
     image: '/images/games/game-memory.jpg',
-    alt: 'Portada del juego CHAN-SE Memory',
+    alt: 'Portada del juego CHAN-SE 2.0 Memory',
     text: 'Parejas, imagenes y pistas ayudan a recordar elementos importantes de los patrimonios arqueologicos.',
   },
   {
-    title: 'CHAN-SE Snake',
+    title: 'CHAN-SE 2.0 Snake',
     tag: 'Aventura',
     image: '/images/games/game-snake.jpg',
-    alt: 'Portada del juego CHAN-SE Snake',
+    alt: 'Portada del juego CHAN-SE 2.0 Snake',
     text: 'Un camino de preguntas y avances para llegar a la meta con mas conocimiento y entusiasmo.',
   },
 ]
 
 const authors = [
   'Cano Diaz Graciela',
-  'De la Cruz Mota Victor Luis',
+  'De la Cruz Mota Victorluis',
   'Leon Aranibar Mia',
   'Montes Acosta Liam Joshua',
   'Moreno Lopez Aynara Isabel',
@@ -237,15 +237,15 @@ const authors = [
 const teamPhotos = [
   {
     src: '/images/team/equipo-01.jpeg',
-    alt: 'Equipo CHAN-SE junto al material de memoria',
+    alt: 'Equipo CHAN-SE 2.0 junto al material de memoria',
   },
   {
     src: '/images/team/equipo-02.jpeg',
-    alt: 'Estudiantes presentando el proyecto CHAN-SE',
+    alt: 'Estudiantes presentando el proyecto CHAN-SE 2.0',
   },
   {
     src: '/images/team/equipo-03.jpeg',
-    alt: 'Material ludico del proyecto CHAN-SE',
+    alt: 'Material ludico del proyecto CHAN-SE 2.0',
   },
   {
     src: '/images/team/equipo-04.jpeg',
@@ -253,7 +253,7 @@ const teamPhotos = [
   },
   {
     src: '/images/team/equipo-05.jpeg',
-    alt: 'Exposicion escolar del proyecto CHAN-SE',
+    alt: 'Exposicion escolar del proyecto CHAN-SE 2.0',
   },
 ]
 </script>
