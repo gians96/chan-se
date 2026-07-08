@@ -226,7 +226,7 @@ const games = [
 ]
 
 const authors = [
-  'Cano Diaz Graciela',
+  'Alejandro Moran Ipanaque',
   'De la Cruz Mota Victorluis',
   'Leon Aranibar Mia',
   'Montes Acosta Liam Joshua',
